@@ -44,4 +44,3 @@ An end-to-end machine learning pipeline for **Multilingual Speech Recognition** 
 * **Machine Learning & Visualization:** `scikit-learn`, `NumPy`, `Pandas`, `Matplotlib`, `Seaborn`
 ```[cite: 282, 283, 284, 285, 286]
 
-این متن آماده است و می‌توانید مستقیم در فایل `README.md` ریپازیتوری پروژه نهایی قرار دهید.
